@@ -12,10 +12,13 @@ font-size:30px ;
 font-weight: 900px;
 }
 .color{
-    color: rgb(209, 112, 9);
+    color: rgb(228, 116, 11);
 }
 header{
     background-color: rgb(249, 247, 244);
+background: url("../Images/developer.png"), url("Images/header_bg.png"),rgb(249, 247, 244);
+background-position:top left, right bottom;
+background-repeat: no-repeat;
     padding-top: 30px;
     width: 100%;
 }
@@ -41,12 +44,49 @@ nav .menu a {
 }
 .btn{
     
-    background-color:rgb(209, 112, 9) ;
+    background-color:rgb(228, 116, 11) ;
     border: none;
     padding: 18px 35px;
     font-size: 20px;
     font-weight:bolder ;
     color: aliceblue;
     border-radius: 10px;
+    cursor: pointer;
 
 }
+#banner{
+    
+    margin: 47px 38px 0px 160px;
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+}
+.banner-content h2{
+    font-size: 20px;
+    
+    color: #474747;
+    margin-bottom: 5px;
+}
+.banner-content h1{
+    font-size: 40px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 10px;
+}
+.banner-content p{
+font-size: 18px;
+color: #757575;
+    line-height: 30px;
+    margin-bottom:15px ;
+}
+.banner-content{
+
+    width: 800px;
+}
+#banner .banner-images img{
+ width: 400px; 
+  height: 400px;
+   vertical-align: middle;
+
+}
+
